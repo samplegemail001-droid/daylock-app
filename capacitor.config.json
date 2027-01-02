@@ -1,0 +1,8 @@
+{
+  "appId": "com.daylock.app",
+  "appName": "DAYLOCK",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
